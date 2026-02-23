@@ -17,16 +17,6 @@ A responsive YouTube homepage clone built using pure HTML and CSS.
 - CSS3 (Flexbox & Grid)
 - Media Queries
 
-## 📂 Project Structure
-youtube_final_project
-│
-├── index.html
-├── styles/
-├── thumbnails/
-├── sidebars-icons/
-└── youtube-icons/
-
-
 ## 🎯 Learning Objectives
 
 This project was created to practice:
